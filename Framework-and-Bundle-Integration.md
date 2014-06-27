@@ -46,7 +46,9 @@
     ```objc
     FPPickerController *fpController = [FPPickerController new];
     fpController.fpdelegate = self;
-
+    ```
+  3. Implement the delegate methods
+    ```objc
     #pragma mark - FPPicker Delegate Methods
 
     - (void)FPPickerController:(FPPickerController *)picker didFinishPickingMediaWithInfo:(NSDictionary *)info;
