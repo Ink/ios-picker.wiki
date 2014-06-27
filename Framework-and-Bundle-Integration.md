@@ -3,16 +3,17 @@
 ## Installation Instructions
 
 ### For iOS Pros:
-  1. Get an API Key
-    - Go to [Filepicker.io](www.filepicker.io) to register an account.
-    - API Keys are typically randomized and 20 characters long.
 
-  2. Insert the framework and bundle
-    - Download or clone the repository.
-    - Under `/dist`, you'll find `FPPicker.framework` and `FPPicker.bundle`.
-    - Drag both into your project, typically into your framework folder (*)
+1. Get an API Key
+  - Go to [Filepicker.io](www.filepicker.io) to register an account.
+  - API Keys are typically randomized and 20 characters long.
 
-    <img src="https://github.com/Filepicker/ios/raw/cleanup-for-ios6/Docs/35.png" width="259" height="451">
+2. Insert the framework and bundle
+  - Download or clone the repository.
+  - Under `/dist`, you'll find `FPPicker.framework` and `FPPicker.bundle`.
+  - Drag both into your project, typically into your framework folder (*)
+
+  <img src="https://github.com/Filepicker/ios/raw/cleanup-for-ios6/Docs/35.png" width="259" height="451">
 
   (*) You may want to check "Copy items into destination group's folder" so both the framework and bundle are copied into your project.
 
@@ -28,28 +29,26 @@
   <img src="https://github.com/Filepicker/ios/raw/cleanup-for-ios6/Docs/70.png" width="678" height="261">
 
 4. Settings
-
   - In `YourApplication-Info.plist`, add the following key/value:
 
-  ```
-  Key: "Filepicker API Key"
-  Value: YOUR_API_KEY (that you got from step 1)
-  ```
+    ```
+    Key: "Filepicker API Key"
+    Value: YOUR_API_KEY (that you got from step 1)
+    ```
 
   <img src="https://github.com/Filepicker/ios/raw/cleanup-for-ios6/Docs/150.png" width="590" height="125">
 
-5. Use it
 
-  `#import <FPPicker/FPPicker.h>` in your `ViewController.h` or other places where you want to use it.
+5. Using it
+  1. `#import <FPPicker/FPPicker.h>` in your `ViewController.h` or other places where you want to use it.
 
-6. Initialize it
+  2. Instantiate the object
+    ```objc
+    FPPickerController *fpController = [FPPickerController new];
+    fpController.fpdelegate = self;
 
-  ```objc
-  FPPickerController *fpController = [FPPickerController new];
-  fpController.fpdelegate = self;
+    #pragma mark - FPPicker Delegate Methods
 
-  #pragma mark - FPPicker Delegate Methods
-
-  - (void)FPPickerController:(FPPickerController *)picker didFinishPickingMediaWithInfo:(NSDictionary *)info;
-  - (void)FPPickerControllerDidCancel:(FPPickerController *)picker;
-  ```
+    - (void)FPPickerController:(FPPickerController *)picker didFinishPickingMediaWithInfo:(NSDictionary *)info;
+    - (void)FPPickerControllerDidCancel:(FPPickerController *)picker;
+    ```
