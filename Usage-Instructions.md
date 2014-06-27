@@ -39,7 +39,7 @@ fpController.maxFiles = 5;
 
 
 /* Control if we should upload or download the files for you.
- * Default is YES. 
+ * Default is YES.
  * When a user selects a local file, we'll upload it and return a remote URL.
  * When a user selects a remote file, we'll download it and return the filedata to you.
  */
@@ -49,8 +49,8 @@ fpController.shouldDownload = YES;
 
 // Display it
 
-[self presentViewController:fpController 
-                   animated:YES 
+[self presentViewController:fpController
+                   animated:YES
                  completion:nil];
 ```
 
@@ -72,21 +72,21 @@ fpController.dataTypes = @[@"text/plain"];
 // Select and order the sources (Optional) Default is all sources
 
 fpSave.sourceNames = @[
-    FPSourceCamera, 
-    FPSourceCameraRoll, 
-    FPSourceDropbox, 
-    FPSourceFacebook, 
-    FPSourceGmail, 
-    FPSourceBox, 
-    FPSourceGithub, 
-    FPSourceGoogleDrive, 
+    FPSourceCamera,
+    FPSourceCameraRoll,
+    FPSourceDropbox,
+    FPSourceFacebook,
+    FPSourceGmail,
+    FPSourceBox,
+    FPSourceGithub,
+    FPSourceGoogleDrive,
     FPSourceImagesearch
 ];
 
 // Set the data and data type to be saved
 
 fpSave.data = [NSData new];
-fpSave.dataType = @"text/plain";   
+fpSave.dataType = @"text/plain";
 //alternative: fpSave.dataExtension = @"txt"
 
 // (Optional) Propose the default file name
@@ -99,22 +99,22 @@ if (UI_USER_INTERFACE_IDIOM() == UIUserInterfaceIdiomPad)
 {
     self.popoverController = [[UIPopoverController alloc] initWithContentViewController:fpSave];
 
-    // You can set the delegate of the popover to be the FPPicker if you want FPPicker to report 
+    // You can set the delegate of the popover to be the FPPicker if you want FPPicker to report
     // when the popover has been dismissed as a cancel
 
     self.popoverController.delegate = fpSave;
 
     self.popoverController.popoverContentSize = CGSizeMake(320, 520);
-    
-    [self.popoverController presentPopoverFromRect:[sender frame] 
-                                            inView:self.view 
-                          permittedArrowDirections:UIPopoverArrowDirectionAny 
+
+    [self.popoverController presentPopoverFromRect:[sender frame]
+                                            inView:self.view
+                          permittedArrowDirections:UIPopoverArrowDirectionAny
                                           animated:YES];
-} 
+}
 else
 {
-    [self presentViewController:fpSave 
-                       animated:YES 
+    [self presentViewController:fpSave
+                       animated:YES
                     completion:nil];
 }
 ```
@@ -129,7 +129,7 @@ else
 
 - Keys in the `info` dictionary
     - `FPPickerControllerFilename`
-        - A `NSString` with the filename 
+        - A `NSString` with the filename
             - e.g: `202342304.jpg`
     - `FPPickerControllerMediaType`
         - The `UTType` for the file
@@ -140,10 +140,10 @@ else
     - `FPPickerControllerRemoteURL`
         - A `NSString` with the URL for the file
             - e.g: https://www.filepicker.io/api/file/we9f3kf93qls0)
-    - (When Possible) `FPPickerControllerOriginalImage`
+    - `FPPickerControllerOriginalImage` *(when available)*
         - A `UIImage`
             - e.g: `<UIImage: 0x8a37730>`
-    - (When Possible) `FPPickerControllerKey`
+    - `FPPickerControllerKey` *(when available)*
         - An S3 key if the developer has set up Amazon S3 account at Filepicker.io
             - e.g: JENAoTrDSPGFMrdxMd2R_photo.jpg
 
@@ -153,10 +153,10 @@ else
 ```
 - *OPTIONAL (since version 2.4.6)*
 - Keys in the info dictionary
-    - (When Possible) `FPPickerControllerThumbnailImage`
+    - `FPPickerControllerThumbnailImage` *(when available)*
     - The `UIImage`
-    - e.g: `<UIImage: 0x8a37730>`
-  
+        - e.g: `<UIImage: 0x8a37730>`
+
 ```objc
 - (void)FPPickerControllerDidCancel:(FPPickerController *)picker
 ```
@@ -177,7 +177,7 @@ else
 
 `FPSaveController:didFinishPickingMediaWithInfo:` is called when the save action has completed.
 
-- **IMPORTANT NOTE:** `info` is an empty `NSDictionary`; nothing is being passed back 
+- **IMPORTANT NOTE:** `info` is an empty `NSDictionary`; nothing is being passed back
 
 ```objc
 - (void)FPSaveControllerDidCancel:(FPSaveController *)picker;
@@ -241,4 +241,4 @@ else
         - www.instagram.com
         - Open: "image/jpeg"
         - Save: nil
-    
+
