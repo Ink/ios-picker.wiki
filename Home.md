@@ -18,15 +18,15 @@ The easiest way to import content into your application.
 
 ## Installation
 
-  - [Installation](https://github.com/Ink/ios-picker/wiki/Installation)
+  - [Installation](Installation)
 
 ## Usage Instructions
 
-  - [Usage Instructions](https://github.com/Ink/ios-picker/wiki/Usage-instructions)
+  - [Usage Instructions](Usage-instructions)
 
 ## Common Tips
 
-  - [Common tips](https://github.com/Ink/ios-picker/wiki/Common-Tips)
+  - [Common Tips](Common-Tips)
 
 ## License
 
