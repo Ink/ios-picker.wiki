@@ -18,6 +18,8 @@ The easiest way to import content into your application.
 
 ## Installation
 
+  Filepicker can be integrated into your iOS app by using [Cocoapods](http://cocoapods.org/), or alternatively including our prebuilt `FPPicker.framework` + `FPPicker.bundle`. To learn more, please check:
+
   - [Installation](https://github.com/Ink/ios-picker/wiki/1.-Installation)
 
 ## Usage Instructions
