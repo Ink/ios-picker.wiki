@@ -1,5 +1,3 @@
-## Usage Instructions
-
 #### Importing
 
 ```objc
