@@ -1,6 +1,6 @@
 ## Common Tips
 
-1. The app builds, but crashes when I try to present the modal
+- The app builds, but crashes when I try to present the modal
   It may be that you haven't set your API Key as it's checked the first time it's loaded.
 
   - Go to [Filepicker.io](www.filepicker.io) to register an account.
@@ -10,7 +10,7 @@
     Key: "Filepicker API Key"
     Value: YOUR_API_KEY (that you got from registering)
     ```
-2. I'm using a popover in iPad and the login screens look terrible.
+- I'm using a popover in iPad and the login screens look terrible.
 
   Our ability to deliver mobile pages is partly dependent on the service itself. Some have no mobile page at all. Others examine the user agent string and return the iPad version, not a popover friendly one. I've had good luck changing my user-agent string for a couple services.
 
