@@ -41,4 +41,4 @@ The easiest way to import content into your application.
 
 ## License
 
-See license.txt.
+See [license.txt](/license.txt).
