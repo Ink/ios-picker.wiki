@@ -40,7 +40,7 @@
 
 
 5. Using it
-  1. `#import <FPPicker/FPPicker.h>` in your `ViewController.h` or other places where you want to use it.
+  1. `#import <FPPicker/FPPicker.h>` into your `ViewController.h` or anywhere else you may want to use Filepicker.
 
   2. Instantiate the object
     ```objc
@@ -51,6 +51,13 @@
     ```objc
     #pragma mark - FPPicker Delegate Methods
 
-    - (void)FPPickerController:(FPPickerController *)picker didFinishPickingMediaWithInfo:(NSDictionary *)info;
-    - (void)FPPickerControllerDidCancel:(FPPickerController *)picker;
+    - (void)FPPickerController:(FPPickerController *)picker didFinishPickingMediaWithInfo:(NSDictionary *)info
+    {
+      // Handle accordingly
+    }
+    
+    - (void)FPPickerControllerDidCancel:(FPPickerController *)picker
+    {
+      // Handle accordingly
+    }
     ```
