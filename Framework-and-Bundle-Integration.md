@@ -42,14 +42,14 @@
 
   `#import <FPPicker/FPPicker.h>` in your `ViewController.h` or other places where you want to use it.
 
-  - Initialize it:
+6. Initialize it
 
-```objc
-FPPickerController *fpController = [FPPickerController new];
-fpController.fpdelegate = self;
+  ```objc
+  FPPickerController *fpController = [FPPickerController new];
+  fpController.fpdelegate = self;
 
-#pragma mark - FPPicker Delegate Methods
+  #pragma mark - FPPicker Delegate Methods
 
-- (void)FPPickerController:(FPPickerController *)picker didFinishPickingMediaWithInfo:(NSDictionary *)info;
-- (void)FPPickerControllerDidCancel:(FPPickerController *)picker;
-```
+  - (void)FPPickerController:(FPPickerController *)picker didFinishPickingMediaWithInfo:(NSDictionary *)info;
+  - (void)FPPickerControllerDidCancel:(FPPickerController *)picker;
+  ```
