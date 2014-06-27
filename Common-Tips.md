@@ -14,7 +14,7 @@
 
   Our ability to deliver mobile pages is partly dependent on the service itself. Some have no mobile page at all. Others examine the user agent string and return the iPad version, not a popover friendly one. I've had good luck changing my user-agent string for a couple services.
 
-  Add this to your `AppDelegate.m`
+  Add this to your `AppDelegate.m`:
 
   ```objc
   /*
@@ -25,7 +25,9 @@
   {
       // Set user agent (the only problem is that we can't modify the User-Agent later in the program)
 
-      NSDictionary *dictionary = [[NSDictionary alloc] initWithObjectsAndKeys:@"Mozilla/5.0 (iPhone; CPU iPhone OS 5_0 like Mac OS X) AppleWebKit/534.46 (KHTML, like Gecko) Version/5.1 Mobile/9A334 Safari/7534.48.3", @"UserAgent", nil];
+      NSDictionary *dictionary = @{
+        @"UserAgent":@"Mozilla/5.0 (iPhone; CPU iPhone OS 5_0 like Mac OS X) AppleWebKit/534.46 (KHTML, like Gecko) Version/5.1 Mobile/9A334 Safari/7534.48.3"
+      };
 
       [[NSUserDefaults standardUserDefaults] registerDefaults:dictionary];
   }
