@@ -12,9 +12,9 @@ The easiest way to import content into your application.
   - Xcode 5
   - [Cocoapods](http://cocoapods.org) (optional)
 
-  - Other Linked Libraries (You don't need to download these. Already installed.)
-    - AFNetworking 2.x (https://github.com/AFNetworking/AFNetworking/)
-    - MBProgressHUD (https://github.com/jdg/MBProgressHUD)
+  - Other Linked Libraries (you don't need to download these. Already installed.)
+    - [AFNetworking 2.x](https://github.com/AFNetworking/AFNetworking/)
+    - [MBProgressHUD](https://github.com/jdg/MBProgressHUD)
 
 ## Installation
 
