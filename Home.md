@@ -24,7 +24,7 @@ The easiest way to import content into your application.
 
   1. [Installation Instructions](https://github.com/Ink/ios-picker/wiki/1.-Installation)
   2. [Usage Instructions](https://github.com/Ink/ios-picker/wiki/2.-Usage-instructions)
-  3. [Demo](https://github.com/Ink/ios-picker/wiki/3.-Demo)
+  3. [Demo Projects](https://github.com/Ink/ios-picker/wiki/3.-Demo-Projects)
   4. [Common Tips](https://github.com/Ink/ios-picker/wiki/5.-Common-Tips)
 
 ## License
