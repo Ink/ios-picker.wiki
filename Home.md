@@ -26,8 +26,8 @@ The easiest way to import content into your application.
   2. [Usage](https://github.com/Ink/ios-picker/wiki/2.-Usage)
   3. [Programmatic API Usage](https://github.com/Ink/ios-picker/wiki/3.-Programmatic-API-Usage) *(new in v5)*
   4. [Theming in iOS](https://github.com/Ink/ios-picker/wiki/3.-Theming-in-iOS) *(new in v5)*
-  5. [Demo Projects](https://github.com/Ink/ios-picker/wiki/5.-Demo-Projects)
-  6. [Common Tips](https://github.com/Ink/ios-picker/wiki/6.-Common-Tips)
+  5. [Common Tips](https://github.com/Ink/ios-picker/wiki/5.-Common-Tips)
+  6. [Demo Projects](https://github.com/Ink/ios-picker/wiki/6.-Demo-Projects)
 
 ## License
 
